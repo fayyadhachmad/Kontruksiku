@@ -53,8 +53,17 @@ export default function Footer() {
 
         <div className="flex flex-col gap-6">
           <h3 className="text-white font-semibold font-plus-jakarta-sans">Lokasi Kami</h3>
-          <div className="w-full aspect-video bg-inverse-primary/10 rounded-lg flex items-center justify-center border border-outline-variant/20">
-            <span className="material-symbols-outlined text-4xl text-inverse-primary/50">map</span>
+          <div className="w-full aspect-video rounded-lg overflow-hidden border border-outline-variant/20 bg-inverse-surface">
+            <iframe
+              title="Lokasi Kantor Kontruksiku"
+              src={OFFICE_LOCATION.embedUrl}
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </div>
       </div>
