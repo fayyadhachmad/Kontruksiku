@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { TEAM } from '@/lib/constants'
 import { Metadata } from 'next'
+import { Eye, Flag, CheckCircle2 } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Tentang Kami',
@@ -71,7 +72,7 @@ export default function TentangKami() {
         <div className="container-custom grid md:grid-cols-2 gap-8">
           <div className="bg-surface p-10 rounded-3xl border border-outline-variant/20 shadow-sm">
             <div className="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mb-8">
-              <span className="material-symbols-outlined text-3xl">visibility</span>
+              <Eye size={32} />
             </div>
             <h3 className="text-3xl font-bold font-plus-jakarta-sans mb-4">Visi Kami</h3>
             <p className="text-on-surface-variant text-lg leading-relaxed">
@@ -80,7 +81,7 @@ export default function TentangKami() {
           </div>
           <div className="bg-surface p-10 rounded-3xl border border-outline-variant/20 shadow-sm">
             <div className="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mb-8">
-              <span className="material-symbols-outlined text-3xl">flag</span>
+              <Flag size={32} />
             </div>
             <h3 className="text-3xl font-bold font-plus-jakarta-sans mb-6">Misi Kami</h3>
             <ul className="space-y-4">
@@ -90,7 +91,7 @@ export default function TentangKami() {
                 'Memprioritaskan keselamatan kerja dan kesejahteraan seluruh tim di lapangan.'
               ].map((item, i) => (
                 <li key={i} className="flex gap-4 items-start">
-                  <span className="material-symbols-outlined text-primary mt-1 shrink-0">check_circle</span>
+                  <CheckCircle2 size={24} className="text-primary mt-1 shrink-0" />
                   <span className="text-on-surface-variant">{item}</span>
                 </li>
               ))}

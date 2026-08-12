@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { OFFICE_LOCATION } from '@/lib/constants'
+import { MapPin, Phone, Mail, Clock, ChevronDown, ExternalLink } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Kontak',
@@ -40,8 +41,8 @@ export default function Kontak() {
                 <h2 className="text-2xl font-bold font-plus-jakarta-sans mb-8">Informasi Kontak</h2>
                 <ul className="space-y-8">
                   <li className="flex gap-4">
-                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center shrink-0">
-                      <span className="material-symbols-outlined">location_on</span>
+                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                      <MapPin size={24} />
                     </div>
                     <div>
                       <p className="font-bold mb-1">Kantor Pusat</p>
@@ -49,8 +50,8 @@ export default function Kontak() {
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center shrink-0">
-                      <span className="material-symbols-outlined">call</span>
+                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                      <Phone size={24} />
                     </div>
                     <div>
                       <p className="font-bold mb-1">Telepon & WhatsApp</p>
@@ -59,8 +60,8 @@ export default function Kontak() {
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center shrink-0">
-                      <span className="material-symbols-outlined">mail</span>
+                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                      <Mail size={24} />
                     </div>
                     <div>
                       <p className="font-bold mb-1">Email</p>
@@ -69,8 +70,8 @@ export default function Kontak() {
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-full flex items-center justify-center shrink-0">
-                      <span className="material-symbols-outlined">schedule</span>
+                    <div className="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                      <Clock size={24} />
                     </div>
                     <div>
                       <p className="font-bold mb-1">Jam Operasional</p>
@@ -126,7 +127,7 @@ export default function Kontak() {
                       <option value="renovasi">Renovasi</option>
                       <option value="lainnya">Lainnya</option>
                     </select>
-                    <span className="material-symbols-outlined absolute right-4 pointer-events-none text-outline">expand_more</span>
+                    <ChevronDown size={24} className="absolute right-4 pointer-events-none text-outline" />
                   </div>
                 </div>
 
@@ -161,7 +162,7 @@ export default function Kontak() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 shrink-0 px-6 py-3 bg-primary text-white text-label-bold rounded-xl hover:bg-inverse-surface transition-colors shadow-sm"
             >
-              <span className="material-symbols-outlined text-[18px]">open_in_new</span>
+              <ExternalLink size={18} />
               BUKA DI GOOGLE MAPS
             </Link>
           </div>

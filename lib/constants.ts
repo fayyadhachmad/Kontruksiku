@@ -1,4 +1,5 @@
 import { Service, Project, TeamMember } from './types';
+import { DraftingCompass, Building2, HardHat, PencilRuler, Zap, Wrench } from 'lucide-react';
 
 /**
  * Konfigurasi lokasi kantor — ubah hanya di sini jika alamat berubah.
@@ -24,48 +25,48 @@ export const SERVICES: Service[] = [
     id: 'general-contractor',
     title: 'General Contractor',
     description: 'Manajemen komprehensif seluruh fase konstruksi, dari perencanaan hingga handover dengan standar kualitas tertinggi.',
-    icon: 'architecture',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD7Qu6c3T39-z9eRWMnUaHQ2DkFb0O3U-tmqyDmMbp1ZfmxSlw4z37h-P64s9C3lvDaBhxRdTgLlgC-MGxR9ZoJUNAA9JQiTuBOpommOyTxBDkPQDb9bFxUVBE4ki28VEqE8Z9OosEpa-WTORCKV7cLpuwuZJFBAJmwKhEqMN52iAMsNqTtLFOmkc0UaNDTxLc0r-bav4v2qHy4LtRYdbKrmxm5g45iC6SHflgfmPeJjhikWhNPkW1k',
+    icon: DraftingCompass,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD7Qu6c3T39-z9eRWMnUaHQ2DkFb0O3U-tmqyDmMbp1ZfmxSlw4z37h-P64s9C3lvDaBhxRdTgLlgC-MGxR9ZoJUNAA9JQiTuBOpommOyTxBDkPQDb9bFxUVBE4ki28VEqE8Z9OosEpa-WTORCKV7cLpuwuZJFBAJmwKhEqMN52iAMsNqTtLFOmkc0UaNDTxLc0r-bav4v2qHy4LtRYdbKrmxm5g45iC6SHflgfmPeJjhikWhNPkW1k=s0',
     link: '/layanan#general-contractor'
   },
   {
     id: 'building-construction',
     title: 'Building Construction',
     description: 'Spesialisasi dalam mendirikan struktur komersial dan residensial bertingkat tinggi dengan presisi dan efisiensi.',
-    icon: 'domain',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBqkQUUw6I6MP9VcdAGxNsVuaRKQQYR4VAfWG5UdOY9SaK78ePeFiUwmiIgRyXH0jpO4yV529VKttBdHWjTaIMMRET7hypHqreIodLfmoJiqYroHon3zduVjqHwxWYQyxYb5FKWkYcr-IS0G-ncUo0e1bjWocjaH7bpQwCY6ZKiW5oi-HHEqIq9CPE6ra2UjBB-gEJafwXMWuqAwmlJm_qqcBWfWBxAHs2YyXEViMvtQMd62hCGlTZA',
+    icon: Building2,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBqkQUUw6I6MP9VcdAGxNsVuaRKQQYR4VAfWG5UdOY9SaK78ePeFiUwmiIgRyXH0jpO4yV529VKttBdHWjTaIMMRET7hypHqreIodLfmoJiqYroHon3zduVjqHwxWYQyxYb5FKWkYcr-IS0G-ncUo0e1bjWocjaH7bpQwCY6ZKiW5oi-HHEqIq9CPE6ra2UjBB-gEJafwXMWuqAwmlJm_qqcBWfWBxAHs2YyXEViMvtQMd62hCGlTZA=s0',
     link: '/layanan#building-construction'
   },
   {
     id: 'civil-construction',
     title: 'Civil Construction',
     description: 'Pembangunan infrastruktur skala besar seperti jalan, jembatan, dan fasilitas publik lainnya.',
-    icon: 'engineering',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCmK5fA_nFg9GyCmYumvMD5FscBLU__dAfGc4t_6iP5FSimqlvgoprq7JhrVV3B1FRLAuBTWp1mQYnnART88pl5Jrzef8YmzJyyUSFcxuDIVIIppYugLIqVi0Ye4hUYaOJI9Q_d-QBZyUJjEsUUKbziC2nWzZbS6hcSwF2HRBPHbtr2UAOK7DVquC9n5HvZm-l-mp0UJtslg3MFPY_VCqCfl2tWmLDscxzWPagnIqjGYO1Kqw5rSKQ8',
+    icon: HardHat,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCmK5fA_nFg9GyCmYumvMD5FscBLU__dAfGc4t_6iP5FSimqlvgoprq7JhrVV3B1FRLAuBTWp1mQYnnART88pl5Jrzef8YmzJyyUSFcxuDIVIIppYugLIqVi0Ye4hUYaOJI9Q_d-QBZyUJjEsUUKbziC2nWzZbS6hcSwF2HRBPHbtr2UAOK7DVquC9n5HvZm-l-mp0UJtslg3MFPY_VCqCfl2tWmLDscxzWPagnIqjGYO1Kqw5rSKQ8=s0',
     link: '/layanan#civil-construction'
   },
   {
     id: 'architectural-works',
     title: 'Architectural Works',
     description: 'Perancangan arsitektur kustom yang menyeimbangkan inovasi estetika dengan fungsionalitas ruang.',
-    icon: 'design_services',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDOfhm6TD1PElXmXl1qv7yrkUhBrO7Mxv-G7HdAlNGBF_-yqLo_pmr-GCtQimQ2cNVN2jXE6ZzwCK0nCFKZOrclsa1DixXMMGa4EQ3AJNjAaar3BHjruURVVfYz8EUlPAcQ31AhjPMXuKBgi5xXt7qdlZfcp8H4VRSVb3NjxO2ES0T9xHvnhmokjj3UKrULl8FXzIrVYe8rT1cd9AEqWVlmJk6crbLXUGT4VV0jFm4cQ4dxtU5nWCrE',
+    icon: PencilRuler,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDOfhm6TD1PElXmXl1qv7yrkUhBrO7Mxv-G7HdAlNGBF_-yqLo_pmr-GCtQimQ2cNVN2jXE6ZzwCK0nCFKZOrclsa1DixXMMGa4EQ3AJNjAaar3BHjruURVVfYz8EUlPAcQ31AhjPMXuKBgi5xXt7qdlZfcp8H4VRSVb3NjxO2ES0T9xHvnhmokjj3UKrULl8FXzIrVYe8rT1cd9AEqWVlmJk6crbLXUGT4VV0jFm4cQ4dxtU5nWCrE=s0',
     link: '/layanan#architectural-works'
   },
   {
     id: 'mechanical-electrical',
     title: 'Mechanical & Electrical',
     description: 'Implementasi sistem MEP yang canggih dan efisien energi untuk berbagai jenis bangunan.',
-    icon: 'bolt',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCM4npVK3C-L1ejXChGDXqakqGS9B3SsRzjzUXB5mzI49RQ3vODPG_1NpwjVNfLzJNJv9XiKzXsmNImVtfKq1vW0vbjwTVl6RvUeTD9QD3XwRFz6cHhYySJNc1QlaoxaiZ-XRZN5xxm9WGR-EdPX4oLpaqzxG_i-WDlU4BLYMBGna5rZXTTLYhhKhsQXErAe6jedwE9lEq1fiOSTN91-GS8PEfnH06k5PkfYQnLlRnvlPVZclgInqwE',
+    icon: Zap,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCM4npVK3C-L1ejXChGDXqakqGS9B3SsRzjzUXB5mzI49RQ3vODPG_1NpwjVNfLzJNJv9XiKzXsmNImVtfKq1vW0vbjwTVl6RvUeTD9QD3XwRFz6cHhYySJNc1QlaoxaiZ-XRZN5xxm9WGR-EdPX4oLpaqzxG_i-WDlU4BLYMBGna5rZXTTLYhhKhsQXErAe6jedwE9lEq1fiOSTN91-GS8PEfnH06k5PkfYQnLlRnvlPVZclgInqwE=s0',
     link: '/layanan#mechanical-electrical'
   },
   {
     id: 'renovation',
     title: 'Renovation',
     description: 'Transformasi strategis dan revitalisasi ruang eksisting untuk meningkatkan nilai dan fungsionalitas.',
-    icon: 'build',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuB2RUXB04TfwwAm3hslbP2mt_TaRJ0w1iAuhC4OhGYQoQMeWXlvtUCFcFGO13EL6koUFBaX_Oacy5tQqm2q-9jnmkyzDWsv-x8GJ2wA5Ui3Qm8egyfJrrtHq3tFVojpOgOcFMbbaJAW-HQ471F5eECzkMY7hWgCcIhKAa1uLc1iuxqA8PMTOv62olijCOKXzYBPlSwjLitsjFwTycEIHisRomiFMFBGWGzI62UfSZl-81_mNA1HMkHM',
+    icon: Wrench,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuB2RUXB04TfwwAm3hslbP2mt_TaRJ0w1iAuhC4OhGYQoQMeWXlvtUCFcFGO13EL6koUFBaX_Oacy5tQqm2q-9jnmkyzDWsv-x8GJ2wA5Ui3Qm8egyfJrrtHq3tFVojpOgOcFMbbaJAW-HQ471F5eECzkMY7hWgCcIhKAa1uLc1iuxqA8PMTOv62olijCOKXzYBPlSwjLitsjFwTycEIHisRomiFMFBGWGzI62UfSZl-81_mNA1HMkHM=s0',
     link: '/layanan#renovation'
   }
 ];

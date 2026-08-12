@@ -4,6 +4,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
+import { Menu, X } from 'lucide-react'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -53,9 +54,7 @@ export default function Navbar() {
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle menu"
         >
-          <span className="material-symbols-outlined text-3xl">
-            {isOpen ? 'close' : 'menu'}
-          </span>
+          {isOpen ? <X size={32} /> : <Menu size={32} />}
         </button>
       </div>
 

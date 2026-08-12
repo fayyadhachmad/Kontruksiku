@@ -42,7 +42,7 @@ export default function Layanan() {
                   <Image src={service.image} alt={service.title} fill className="object-cover group-hover:scale-105 transition-transform duration-700" />
                 )}
                 <div className="absolute top-4 right-4 w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center shadow-lg">
-                  <span className="material-symbols-outlined">{service.icon}</span>
+                  <service.icon size={24} />
                 </div>
               </div>
               <div className="p-8 flex flex-col flex-grow">

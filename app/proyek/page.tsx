@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { PROJECTS } from '@/lib/constants'
 import { Metadata } from 'next'
+import { MapPin, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Portofolio Proyek',
@@ -67,7 +68,7 @@ export default function Proyek() {
                 </div>
                 <h3 className="text-2xl font-bold font-plus-jakarta-sans mb-2">{project.title}</h3>
                 <p className="text-on-surface-variant font-medium flex items-center gap-2">
-                  <span className="material-symbols-outlined text-sm">location_on</span>
+                  <MapPin size={14} className="shrink-0" />
                   {project.location} • {project.year}
                 </p>
               </div>
@@ -123,7 +124,7 @@ export default function Proyek() {
               </p>
               <Link href="/kontak" className="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
                 Pelajari Lebih Lanjut
-                <span className="material-symbols-outlined">arrow_forward</span>
+                <ArrowRight size={24} />
               </Link>
             </div>
           </div>

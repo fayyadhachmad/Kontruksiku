@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { MessageCircle } from 'lucide-react'
 
 export default function WhatsAppCTA() {
   return (
@@ -12,7 +13,7 @@ export default function WhatsAppCTA() {
       aria-label="Konsultasi Instan via WhatsApp"
     >
       <div className="absolute inset-0 rounded-full border-2 border-[#25D366] animate-ping opacity-75"></div>
-      <span className="material-symbols-outlined text-3xl relative z-10">chat</span>
+      <MessageCircle size={32} className="relative z-10" />
       
       {/* Tooltip */}
       <div className="absolute right-full mr-4 bg-inverse-surface text-inverse-on-surface text-xs whitespace-nowrap py-2 px-3 rounded opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { OFFICE_LOCATION } from '@/lib/constants'
+import { Share2, ThumbsUp, MapPin, Phone, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
@@ -17,9 +18,9 @@ export default function Footer() {
             Solusi konstruksi profesional untuk mewujudkan proyek berkualitas, tepat waktu, dan sesuai kebutuhan Anda.
           </p>
           <div className="flex gap-4">
-            {/* Social Icons Placeholder */}
-            <span className="material-symbols-outlined hover:text-white cursor-pointer transition-colors">share</span>
-            <span className="material-symbols-outlined hover:text-white cursor-pointer transition-colors">thumb_up</span>
+            {/* Social Icons */}
+            <Share2 size={24} className="hover:text-white cursor-pointer transition-colors" />
+            <ThumbsUp size={24} className="hover:text-white cursor-pointer transition-colors" />
           </div>
         </div>
 
@@ -37,15 +38,15 @@ export default function Footer() {
           <h3 className="text-white font-semibold font-plus-jakarta-sans">Kontak Kami</h3>
           <ul className="flex flex-col gap-4">
             <li className="flex items-start gap-3">
-              <span className="material-symbols-outlined text-white text-xl">location_on</span>
+              <MapPin size={20} className="text-white shrink-0 mt-0.5" />
               <span className="text-sm text-inverse-primary">{OFFICE_LOCATION.addressShort}</span>
             </li>
             <li className="flex items-center gap-3">
-              <span className="material-symbols-outlined text-white text-xl">call</span>
+              <Phone size={20} className="text-white shrink-0" />
               <span className="text-sm text-inverse-primary">+62 21 555 0192</span>
             </li>
             <li className="flex items-center gap-3">
-              <span className="material-symbols-outlined text-white text-xl">mail</span>
+              <Mail size={20} className="text-white shrink-0" />
               <span className="text-sm text-inverse-primary">hello@kontruksiku.id</span>
             </li>
           </ul>

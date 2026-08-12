@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { SERVICES } from '@/lib/constants'
+import { DraftingCompass, ArrowRight } from 'lucide-react'
 
 export default function Home() {
   return (
@@ -73,7 +74,7 @@ export default function Home() {
             />
             {/* Blueprint SVG placeholder decoration */}
             <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 backdrop-blur-md rounded-bl-3xl border-b border-l border-white/20 flex items-center justify-center">
-              <span className="material-symbols-outlined text-white text-4xl">architecture</span>
+              <DraftingCompass size={40} className="text-white" />
             </div>
           </div>
         </div>
@@ -96,13 +97,13 @@ export default function Home() {
             {SERVICES.map(service => (
               <div key={service.id} className="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/30 hover:shadow-md hover:border-primary/30 transition-all group flex flex-col h-full">
                 <div className="w-14 h-14 bg-surface-container-high rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                  <span className="material-symbols-outlined text-2xl">{service.icon}</span>
+                  <service.icon size={24} />
                 </div>
                 <h3 className="text-xl font-bold font-plus-jakarta-sans mb-3">{service.title}</h3>
                 <p className="text-body-md text-on-surface-variant mb-8 flex-grow">{service.description}</p>
                 <Link href={service.link} className="flex items-center gap-2 text-primary font-semibold text-sm group/link mt-auto">
                   Selengkapnya
-                  <span className="material-symbols-outlined text-base group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+                  <ArrowRight size={16} className="group-hover/link:translate-x-1 transition-transform" />
                 </Link>
               </div>
             ))}
