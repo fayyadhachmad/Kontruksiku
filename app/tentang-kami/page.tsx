@@ -16,7 +16,7 @@ export default function TentangKami() {
       <section className="relative w-full h-[50vh] min-h-[400px] flex items-center bg-surface-container-lowest">
         <div className="absolute inset-0 z-0">
           <Image 
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEdLmzNt7g32nQDxHX96Vvofq-_fn-iQzWAeqPx9HStrVKXOcBImIu_xgn0Cu2pq5e-z1d9tMXqHpCqf-03Gqwx-5fHj3G1r52Y8GoaN4TGasIH-tD2JwOEsQ2JJWqlfHJI4VENZmskeJ-R47O6gIXYThzLKEfdKMHhjA4_OuXl_rSQ_2ba8et4nhHnUKUaBPPrYM9aEvwuVCeWNRQ6Z6BSGSx6q5Fc1l086HT75l7BrFFNwaYYU05" 
+            src="/images/hero/hero-tentang.jpg" 
             alt="Tentang Kontruksiku" 
             fill 
             className="object-cover opacity-30 mix-blend-multiply grayscale"
@@ -36,7 +36,7 @@ export default function TentangKami() {
         <div className="container-custom grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
           <div className="lg:col-span-5 relative aspect-[4/5] rounded-2xl overflow-hidden shadow-lg">
             <Image 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWX5IDevISrdXH8jSN0Ua7C-kYt_VKOkEz-xVe_9CAEIjV19OBdzHeLokTC_GzeIJBjg4dhEvVIqXf-5n-dVNKsU_KRlPdgGE0HIdCPi02M7jMQomEZRxkx50EBT3CGRDOiJF7QU6u-PgAncyZIrGNL0YRYpPP1F74IIAMDKW4_nORq38-NsSEk98890cKcbC0cgRvhbzPTy5UfY1PBtSLQFcHn_rW_cUQiOfPjsk1kSkb8uLZpMzK" 
+              src="/images/general/about-profile.jpg" 
               alt="Profil Perusahaan" 
               fill 
               className="object-cover"

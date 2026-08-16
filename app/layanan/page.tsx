@@ -15,7 +15,7 @@ export default function Layanan() {
       <section className="relative w-full h-[50vh] min-h-[400px] flex items-center bg-primary">
         <div className="absolute inset-0 z-0">
           <Image 
-            src="/images/construction-hero.jpg" 
+            src="/images/hero/hero-home.jpg" 
             alt="Layanan Kontruksiku" 
             fill 
             className="object-cover opacity-50 mix-blend-multiply"

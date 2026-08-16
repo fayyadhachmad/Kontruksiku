@@ -9,12 +9,12 @@ export default function Footer() {
       <div className="container-custom grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div className="flex flex-col gap-6">
           <div className="flex items-center gap-3">
-            <Image src="/images/logo.png" alt="Logo" width={40} height={40} className="w-10 h-10 object-contain brightness-0 invert" />
+            <Image src="/images/logo/logo.png" alt="Logo" width={40} height={40} className="w-10 h-10 object-contain" />
             <span className="text-xl font-bold tracking-tight uppercase font-plus-jakarta-sans text-white">
               Kontruksiku
             </span>
           </div>
-          <p className="text-on-surface-variant text-sm leading-relaxed text-inverse-primary">
+          <p className="text-sm leading-relaxed text-white/70">
             Solusi konstruksi profesional untuk mewujudkan proyek berkualitas, tepat waktu, dan sesuai kebutuhan Anda.
           </p>
           <div className="flex gap-4">

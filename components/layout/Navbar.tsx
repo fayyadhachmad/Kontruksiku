@@ -22,7 +22,7 @@ export default function Navbar() {
     <nav className="fixed top-0 w-full z-50 backdrop-blur-md bg-surface/90 h-20 border-b border-outline-variant/30 flex items-center">
       <div className="container-custom flex justify-between items-center w-full">
         <Link href="/" className="flex items-center gap-3">
-          <Image src="/images/logo.png" alt="Kontruksiku Logo" width={40} height={40} className="w-10 h-10 object-contain" />
+          <Image src="/images/logo/logo.png" alt="Kontruksiku Logo" width={40} height={40} className="w-10 h-10 object-contain" />
           <span className="text-xl font-bold tracking-tight uppercase text-on-surface font-plus-jakarta-sans">
             Kontruksiku
           </span>

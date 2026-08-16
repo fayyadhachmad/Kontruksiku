@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { SERVICES } from '@/lib/constants'
-import { DraftingCompass, ArrowRight } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 export default function Home() {
   return (
@@ -10,7 +10,7 @@ export default function Home() {
       <section className="relative w-full min-h-[90vh] flex items-center bg-primary text-white">
         <div className="absolute inset-0 z-0">
           <Image 
-            src="/images/construction-hero.jpg" 
+            src="/images/hero/hero-home.jpg" 
             alt="Construction Hero" 
             fill 
             className="object-cover mix-blend-luminosity opacity-60"
@@ -67,15 +67,12 @@ export default function Home() {
           </div>
           <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
             <Image 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4ZQDqY3hPvJQ9zOBy--ExOPBIR40833HVkSP7fZNtGnVirUOUAre-6mw6jVwmb9lJ3xNmDcfvgeDutFd_mP_qdb68yqI-0j_VGOYGYLiqSWjjwOZLhZRYsHXQCHwfVP2vn6oFT7FXiY4DblUHIN6_dr-G0FaYleEnYgp1pI1SLfHjInntWRyX28I26KVXtcy3THnyVOXbyBi3CXGXpywRtiNbB6xOlFM_ZZbp0MKqyC8-dPp7Hix6" 
+              src="/images/general/about-intro.jpg" 
               alt="Konstruksi Intro" 
               fill 
               className="object-cover"
             />
-            {/* Blueprint SVG placeholder decoration */}
-            <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 backdrop-blur-md rounded-bl-3xl border-b border-l border-white/20 flex items-center justify-center">
-              <DraftingCompass size={40} className="text-white" />
-            </div>
+
           </div>
         </div>
       </section>

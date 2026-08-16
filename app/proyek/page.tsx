@@ -16,7 +16,7 @@ export default function Proyek() {
       <section className="relative w-full h-[50vh] min-h-[400px] flex items-center bg-primary">
         <div className="absolute inset-0 z-0">
           <Image 
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcNesIghfX4oJA9qTOlChf9yIxDcB03EaCv46Z6RUFni5XFaFZHPUdKT7fLkvT-Hvlb-jNakuA61H7sln9XPr5AuJJQmTXt7nLbkqWfZvgoOLQhqFpQ9ZYVLImUcps8GZAMmGsEZMEBuip8mbb4hsBUhA8oH5q5icOxK4Q7H0H2w4ZTNZyohZvf7m1j6cXTxD6oHND1IrWlFeEdTLrRjbu3IXLCCAlu_zV0xcPC9w0vGoQaCWYo1o1" 
+            src="/images/hero/hero-proyek.jpg" 
             alt="Proyek Kontruksiku" 
             fill 
             className="object-cover opacity-40 mix-blend-multiply"
@@ -87,7 +87,7 @@ export default function Proyek() {
               </span>
               <div className="relative aspect-video rounded-3xl overflow-hidden shadow-2xl">
                 <Image 
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpukRuU13FU8YChYGj_oW-lbdzOFsuC8tEiKSXIW5dyrOo5lRRV5revOEKoBU66At5NFjsA8zVeSHqRdDlsh-75KqoBUDjzzkxwtmNBvhglqI2nxu7J3010c9jTszLNdotZQOS_15GxpLza7s_hFi0Y4AGa3iSF51If8lR758jWxIuw5SCohkxM_ZCSQ3iSs3AFtNqLGMI0dWYeQJkHAEGYOPawTJbwAA3heh1KY_3hEE_7N3bAVpX" 
+                  src="/images/projects/project-featured.jpg" 
                   alt="Featured Project" 
                   fill 
                   className="object-cover"
