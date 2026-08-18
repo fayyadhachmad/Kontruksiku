@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import { Metadata } from 'next'
 import { OFFICE_LOCATION } from '@/lib/constants'
-import { MapPin, Phone, Mail, Clock, ChevronDown, ExternalLink } from 'lucide-react'
+import { MapPin, Phone, Mail, Clock, ExternalLink } from 'lucide-react'
+import ConsultationForm from './ConsultationForm'
 
 export const metadata: Metadata = {
   title: 'Kontak',
@@ -101,45 +102,7 @@ export default function Kontak() {
             {/* Form Box */}
             <div className="lg:col-span-7 bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-outline-variant/10">
               <h2 className="text-3xl font-bold font-plus-jakarta-sans mb-8">Mulai Konsultasi</h2>
-              <form className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="relative">
-                    <input type="text" id="name" className="peer w-full h-14 bg-surface px-4 border border-outline-variant/50 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all pt-4 pb-1 text-sm" placeholder=" " required />
-                    <label htmlFor="name" className="absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm transition-all peer-focus:top-3 peer-focus:text-xs peer-focus:text-primary peer-valid:top-3 peer-valid:text-xs pointer-events-none">Nama Lengkap</label>
-                  </div>
-                  <div className="relative">
-                    <input type="email" id="email" className="peer w-full h-14 bg-surface px-4 border border-outline-variant/50 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all pt-4 pb-1 text-sm" placeholder=" " required />
-                    <label htmlFor="email" className="absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm transition-all peer-focus:top-3 peer-focus:text-xs peer-focus:text-primary peer-valid:top-3 peer-valid:text-xs pointer-events-none">Alamat Email</label>
-                  </div>
-                </div>
-                
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="relative">
-                    <input type="tel" id="phone" className="peer w-full h-14 bg-surface px-4 border border-outline-variant/50 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all pt-4 pb-1 text-sm" placeholder=" " required />
-                    <label htmlFor="phone" className="absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm transition-all peer-focus:top-3 peer-focus:text-xs peer-focus:text-primary peer-valid:top-3 peer-valid:text-xs pointer-events-none">Nomor Telepon</label>
-                  </div>
-                  <div className="relative flex flex-col justify-center">
-                    <select id="type" defaultValue="" className="w-full h-14 bg-surface px-4 border border-outline-variant/50 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary outline-none text-sm appearance-none text-on-surface-variant" required>
-                      <option value="" disabled>Pilih Tipe Proyek</option>
-                      <option value="komersial">Komersial</option>
-                      <option value="residensial">Residensial</option>
-                      <option value="infrastruktur">Infrastruktur</option>
-                      <option value="renovasi">Renovasi</option>
-                      <option value="lainnya">Lainnya</option>
-                    </select>
-                    <ChevronDown size={24} className="absolute right-4 pointer-events-none text-outline" />
-                  </div>
-                </div>
-
-                <div className="relative">
-                  <textarea id="message" rows={5} className="peer w-full bg-surface px-4 py-4 border border-outline-variant/50 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all pt-6 text-sm resize-none" placeholder=" " required></textarea>
-                  <label htmlFor="message" className="absolute left-4 top-4 text-on-surface-variant text-sm transition-all peer-focus:top-2 peer-focus:text-xs peer-focus:text-primary peer-valid:top-2 peer-valid:text-xs pointer-events-none">Detail Proyek / Pesan</label>
-                </div>
-
-                <button type="submit" className="w-full h-14 bg-primary text-white font-bold tracking-wide rounded-xl hover:bg-inverse-surface transition-colors mt-4">
-                  KIRIM PESAN
-                </button>
-              </form>
+              <ConsultationForm />
             </div>
           </div>
         </div>
